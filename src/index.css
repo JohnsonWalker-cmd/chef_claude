@@ -1,11 +1,17 @@
+:root {
+  --font-inter: Inter, sans-serif;
+  --color-off-white: #FAFAF8;
+  --radius-control: 6px;
+}
+
 * {
     box-sizing: border-box;
 }
 
 body {
     margin: 0;
-    font-family: Inter, sans-serif;
-    background-color: #FAFAF8;
+    font-family: var(--font-inter);
+    background-color: var(--color-off-white);
 }
 header{
   display: flex;
@@ -36,7 +42,7 @@ main{
   gap: 12px;
 }
 .add-ingredient-form > input{
-  border-radius: 6px;
+  border-radius: var(--radius-control);
   border: 1px solid #D1D5DB;
   padding: 10px 16px;
   box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.05);
@@ -45,11 +51,11 @@ main{
   max-width: 400px;
 }
 .add-ingredient-form > button{
-    font-family: Inter, sans-serif;
-    border-radius: 6px;
+    font-family: var(--font-inter);
+    border-radius: var(--radius-control);
     border: none;
     background-color: #141413;
-    color: #FAFAF8;
+    color: var(--color-off-white);
     width: 150px;
     font-size: 0.875rem;
     font-weight: 500;
@@ -94,12 +100,12 @@ ul.ingredients-list > li {
 
 .get-recipe-container button {
     border: none;
-    border-radius: 6px;
+    border-radius: var(--radius-control);
     background: #D17557;
     box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.05);
-    color: #FAFAF8;
+    color: var(--color-off-white);
     padding: 9px 17px;
-    font-family: Inter, sans-serif;
+    font-family: var(--font-inter);
     font-size: 0.875rem;
     cursor: pointer;
 }
@@ -163,7 +169,7 @@ ul.ingredients-list > li {
   }
   .get-recipe-container h3 {
     font-size: 1rem;             
-    margin: 0 0 4px 0;
+    margin: 0 0 4px;
   }
 
   .get-recipe-container p {
